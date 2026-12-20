@@ -1,0 +1,6 @@
+{
+  "name": "STUDYSYNC",
+  "description": "Make every study session count — an editorial, AI-powered academic productivity workspace for subjects, tasks, focus sessions, notes, flashcards, quizzes, exams, and analytics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
